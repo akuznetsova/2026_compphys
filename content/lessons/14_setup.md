@@ -8,13 +8,11 @@
 :align: center
 | Class                                                          | Pre-Reading      |
 | ---                                                            | ---              |
-| T (12-01): Parallelization & Optimization                      |                  | 
+| T (12-01): [Parallelization & Optimization](./14a_parallel.ipynb)                      |                  | 
 | R (12-03): Supercomputing                                      |                   | 
 :::
 
 
-+ T (12-01): Parallelization + Optimization
-+ R (12-03): Supercomputers
 
 
 ## Reminders 
