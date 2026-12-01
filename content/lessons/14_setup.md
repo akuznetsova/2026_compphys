@@ -1,25 +1,27 @@
----
-downloads:
-  - file: ../in-class/w14_exercises.ipynb
-    title: In-class Exercises
----
 
 # Week 14
 
-+ T (12-01): Special Topics
-+ R (12-03): Special Topics
+## Parallel Computing
 
-## Readings
-### This week: Special Topics
+:::{table} 
+:label: w14
+:align: center
+| Class                                                          | Pre-Reading      |
+| ---                                                            | ---              |
+| T (12-01): Parallelization & Optimization                      |                  | 
+| R (12-03): Supercomputing                                      |                   | 
+:::
+
+
++ T (12-01): Parallelization + Optimization
++ R (12-03): Supercomputers
 
 
 ## Reminders 
-[PS8](../psets/ps8.md) is due **this Wed. Dec. 2nd** at 11:59 PM on HuskyCT.
+[PS7](../psets/ps7.md) is due **this Wed. Dec. 2nd** at 11:59 PM on HuskyCT.
 
-The R&R deadline for PS8 is Friday December 11th. 
+The R&R deadline for PS7 is Friday December 11th. 
 
 Final presentations [next week!](./15_setup.md)
 
-`````{tip}
-You can grab a template for this week's in-class exercises using the download button at the top.  
-`````
+

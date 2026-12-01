@@ -170,9 +170,9 @@ project:
             - file: content/lessons/12_qs.md
               hidden: True
         - file: content/lessons/14_setup.md
-          hidden: True
+          hidden: False
           children:
-            - file: content/lessons/14a_.ipynb
+            - file: content/lessons/14a_parallel.ipynb
               hidden: True
             - file: content/in-class/w14_exercises.ipynb
               hidden: True
