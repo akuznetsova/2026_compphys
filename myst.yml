@@ -173,7 +173,7 @@ project:
           hidden: False
           children:
             - file: content/lessons/14a_parallel.ipynb
-              hidden: True
+              hidden: False
             - file: content/in-class/w14_exercises.ipynb
               hidden: True
             - file: content/lessons/14_qs.md
