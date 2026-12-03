@@ -9,7 +9,7 @@
 | Class                                                          | Pre-Reading      |
 | ---                                                            | ---              |
 | T (12-01): [Parallelization & Optimization](./14a_parallel.ipynb)                      |                  | 
-| R (12-03): Supercomputing                                      |                   | 
+| R (12-03): [Supercomputing](./14b_HPC.ipynb)                                      |                   | 
 :::
 
 

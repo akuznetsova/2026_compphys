@@ -174,8 +174,8 @@ project:
           children:
             - file: content/lessons/14a_parallel.ipynb
               hidden: False
-            - file: content/in-class/w14_exercises.ipynb
-              hidden: True
+            - file: content/lessons/14b_HPC.ipynb
+              hidden: False
             - file: content/lessons/14_qs.md
               hidden: True
         - file: content/lessons/15_setup.md
